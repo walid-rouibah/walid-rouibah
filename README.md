@@ -20,12 +20,10 @@ I'm a developer who enjoys turning ideas into working applications. I'm focused 
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Hammer and Wrench" width="28" height="28" /> Skills & Interests
 
-| Area | What I'm into |
-| --- | --- |
-| **Mobile Development** | Building apps with Dart and Flutter, and Android development |
-| **Programming Languages** | Dart, Python |
-| **Operating Systems** | Linux (daily use, terminal, GNOME) |
-| **Tools** | Git, GitHub, VS Code |
+* Interested in Android app development
+* Interested in learning Flutter and Dart
+* Interested in learning Linux
+* I use tools like Linux and Git
 
 <p align="center">
   <a href="https://skillicons.dev">
