@@ -52,7 +52,7 @@ I'm a developer who enjoys turning ideas into working applications. I'm focused 
 ---
 
 <p align="center">
-  <i>"Curiosity is the pulse of discovery."</i>
+  <i>"Curiosity is the pulse of discovery"</i>
 </p>
 
 <p align="center">
