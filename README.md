@@ -14,7 +14,6 @@ I'm a developer who enjoys turning ideas into working applications. I'm focused 
 
 * Building mobile applications
 * Learning and working on Linux
-* Open to project collaborations
 
 ---
 
