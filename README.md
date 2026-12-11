@@ -3,7 +3,7 @@
 <h3 align="center">Full-Stack Mobile & Backend Developer • Flutter</h3>
 
 <p align="center">
-  Building complete phone apps from frontend to backend servers, and exploring along the way.
+  Building complete phone apps from frontend to backend servers and exploring along the way
 </p>
 
 ---
@@ -33,7 +33,7 @@ I build full-stack phone applications—both interfaces and backend servers—en
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="28" height="28" /> Goals & Interests
 
-* Build full-stack mobile apps (UI and backend)
+* Build full-stack mobile apps
 * Learn servers
 * Dive deeper into Linux
 
