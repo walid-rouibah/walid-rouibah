@@ -10,7 +10,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="28" height="28" /> About Me
 
-I focus on building mobile apps, and I enjoy working on Linux and customizing the GNOME desktop.
+I focus on building mobile apps, enjoy working on Linux and customizing the GNOME desktop, and I'm always curious about how things work under the hood.
 
 ---
 
