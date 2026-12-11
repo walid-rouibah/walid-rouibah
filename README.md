@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Walid <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="Waving hand" width="35" /></h1>
 
-<h3 align="center">Full-Stack Mobile & Backend Developer • Flutter</h3>
+<h3 align="center">Full-Stack Mobile & Backend Developer Flutter</h3>
 
 <p align="center">
   Building complete phone apps from frontend to backend servers and exploring along the way
