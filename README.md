@@ -1,28 +1,20 @@
 <h1 align="center">Hi, I'm Walid <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="Waving hand" width="35" /></h1>
 
-<h3 align="center">Software Developer • Android & Flutter Developer</h3>
+<h3 align="center">Mobile App Developer (Android, iOS & Flutter)</h3>
 
 <p align="center">
-  I build useful software, explore new technologies, and keep improving my skills every day.
+  Turning ideas into helpful apps and growing a little every day.
 </p>
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="28" height="28" /> About Me
 
-I'm a developer who enjoys turning ideas into working applications. I'm focused on mobile app development, and I also enjoy working on Linux and customizing the GNOME desktop.
-
-* Building mobile applications
-* Learning and working on Linux
+I build mobile apps for both Android and iOS, and I enjoy working on Linux and tweaking the GNOME desktop.
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Hammer and Wrench" width="28" height="28" /> Skills & Interests
-
-* Interested in Android app development
-* Interested in learning Flutter and Dart
-* Interested in learning Linux
-* I use tools like Linux and Git
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Hammer and Wrench" width="28" height="28" /> Tools & Tech
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -34,18 +26,17 @@ I'm a developer who enjoys turning ideas into working applications. I'm focused 
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" alt="Books" width="28" height="28" /> Currently Learning
 
-* **Dart & Flutter**: building cross-platform apps
-* **Android Development**: understanding how mobile apps work
-* **Linux**: system usage, the terminal, and desktop customization
+* **Flutter & Dart**: making smooth apps for Android and iOS
+* **Linux & GNOME**: terminal basics and desktop customization
+* **Core programming & Python**: writing cleaner code and problem-solving
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="28" height="28" /> Goals
 
-* Build useful and reliable applications
-* Strengthen my programming fundamentals
-* Keep learning new technologies
-* Grow as a software developer
+* Build reliable apps people actually use
+* Master mobile development for Android and iOS
+* Keep learning new tech without overcomplicating things
 
 ---
 
