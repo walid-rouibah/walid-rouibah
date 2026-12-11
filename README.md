@@ -37,7 +37,6 @@ I'm a developer who enjoys turning ideas into working applications. I'm focused 
 * **Dart & Flutter**: building cross-platform apps
 * **Android Development**: understanding how mobile apps work
 * **Linux**: system usage, the terminal, and desktop customization
-* **Python**: strengthening my programming fundamentals
 
 ---
 
